@@ -1,7 +1,7 @@
 # Job Market Analysis — RemoteOK
 
 Fetches remote job listings from RemoteOK's public API, cleans the data,
-and produces exploratory analysis and charts
+and produces exploratory analysis and charts.
 
 ## Features
 
