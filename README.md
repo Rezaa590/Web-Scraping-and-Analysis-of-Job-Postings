@@ -60,6 +60,9 @@ time you run the script. Re-run it and check your own
 
 ## Author 
 Reda Allah Hasan Zayed 
+
+This project was completed as part of a Elevvo 
+data analysis learning Intrinship task 6
 ## License
 
 MIT — see [LICENSE](LICENSE).
